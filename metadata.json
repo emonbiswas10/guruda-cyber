@@ -1,0 +1,6 @@
+{
+  "name": "CYBR_ — Cyber Brutalism Studio",
+  "description": "Futuristic technical HUD and Cyber Brutalism creative engineering studio showcasing systems design, neural interfaces, and raw digital aesthetics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
