@@ -1,3 +1,8 @@
+import workDataPortal from '../assets/images/work_data_portal_1795878031676.jpg';
+import workNeuralNet from '../assets/images/work_neural_net_1795878031531.jpg';
+import workVoidSystem from '../assets/images/work_void_system_1795878031275.jpg';
+import workGridline from '../assets/images/work_gridline_1795878032307.jpg';
+
 export interface PrincipleItem {
   id: string;
   titleLine1: string;
@@ -72,7 +77,7 @@ export const PROJECTS: ProjectItem[] = [
     id: 'aegis-siem',
     code: 'AEGIS_SIEM',
     category: 'SOC / SIEM SETUP',
-    image: '/src/assets/images/work_data_portal_1795878031676.jpg',
+    image: workDataPortal,
     year: '2026',
     client: 'NEXUS FINTECH CORE',
     summary:
@@ -85,7 +90,7 @@ export const PROJECTS: ProjectItem[] = [
     id: 'breach-vector',
     code: 'BREACH_VECTOR',
     category: 'WEB PENTESTING',
-    image: '/src/assets/images/work_neural_net_1795878031531.jpg',
+    image: workNeuralNet,
     year: '2026',
     client: 'VERIDIAN CLOUD PAY',
     summary:
@@ -98,7 +103,7 @@ export const PROJECTS: ProjectItem[] = [
     id: 'zero-gate',
     code: 'ZERO_GATE',
     category: 'SECURITY AUDIT',
-    image: '/src/assets/images/work_void_system_1795878031275.jpg',
+    image: workVoidSystem,
     year: '2025',
     client: 'BASTION INFRASTRUCTURE',
     summary:
@@ -111,7 +116,7 @@ export const PROJECTS: ProjectItem[] = [
     id: 'kinetic-core',
     code: 'KINETIC_CORE',
     category: 'CUSTOM WEB APP',
-    image: '/src/assets/images/work_gridline_1795878032307.jpg',
+    image: workGridline,
     year: '2026',
     client: 'ORBITAL DATA SYSTEMS',
     summary:
