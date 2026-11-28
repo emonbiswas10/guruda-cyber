@@ -103,7 +103,9 @@ export default function App() {
       <header className="sticky top-0 z-40 w-full bg-[#0A0A0A]/95 backdrop-blur-xs border-b border-[#222222]">
         <div className="w-full px-4 sm:px-8 h-16 flex items-center justify-between gap-4">
           <a
-            href="#top"
+            href="https://www.facebook.com/emon.biswas.768034"
+            target="_blank"
+            rel="noopener noreferrer"
             className="inline-flex items-center gap-2 bg-[#DFFF00] text-[#0A0A0A] px-3.5 py-2 font-display font-bold text-base tracking-wider uppercase whitespace-nowrap shrink-0 hover:bg-white transition-colors duration-150"
           >
             <svg viewBox="0 0 20 20" className="w-4 h-4 fill-current shrink-0" aria-hidden="true">
