@@ -98,10 +98,10 @@ export default function App() {
   const memSegments = Math.round((8.6 / 16) * 24);
 
   return (
-    <div className="min-h-screen bg-[#0A0A0A] text-white flex flex-col">
+    <div className="min-h-screen w-full bg-[#0A0A0A] text-white flex flex-col">
       {/* 1. TOP NAVBAR */}
-      <header className="sticky top-0 z-40 bg-[#0A0A0A]/95 backdrop-blur-xs border-b border-[#222222]">
-        <div className="max-w-[1440px] mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-4">
+      <header className="sticky top-0 z-40 w-full bg-[#0A0A0A]/95 backdrop-blur-xs border-b border-[#222222]">
+        <div className="w-full px-4 sm:px-8 h-16 flex items-center justify-between gap-4">
           <a
             href="#top"
             className="inline-flex items-center gap-2 bg-[#DFFF00] text-[#0A0A0A] px-3.5 py-2 font-display font-bold text-base tracking-wider uppercase whitespace-nowrap shrink-0 hover:bg-white transition-colors duration-150"
@@ -193,7 +193,7 @@ export default function App() {
       </header>
 
       {/* MAIN CONTAINER */}
-      <main id="top" className="flex-1 w-full max-w-[1440px] mx-auto border-x border-[#222222]">
+      <main id="top" className="flex-1 w-full">
         {/* 2. HERO SECTION */}
         <section className="relative grid grid-cols-1 lg:grid-cols-12 border-b border-[#222222]">
           <span aria-hidden="true" className="hidden lg:block absolute top-0 left-12 -translate-x-1/2 -translate-y-1/2 text-neutral-500 text-xs font-mono-tech z-20">+</span>
